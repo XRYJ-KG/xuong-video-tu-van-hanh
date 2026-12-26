@@ -1,0 +1,9 @@
+[
+ {"ma": "meo-man-hinh", "nhom": "meo-may-tinh", "caption": "Chụp một vùng màn hình trên Windows",
+  "canh": [{"loi": "Gửi ai hay chụp màn hình, chỉ cần ba phím là xong."},
+           {"loi": "Bấm Windows, Shift và S cùng lúc."},
+           {"loi": "Kéo chuột chọn vùng cần chụp, rồi dán vào đâu cũng được."}]},
+ {"ma": "meo-ngu", "nhom": "doi-song", "caption": "Đặt giờ tắt nhạc trước khi ngủ",
+  "canh": [{"loi": "Gửi ai nghe nhạc rồi ngủ quên, chỉ cần hẹn giờ."},
+           {"loi": "Vào đồng hồ, chọn hẹn giờ, rồi chọn dừng phát khi hết giờ."}]}
+]
